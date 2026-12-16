@@ -47,6 +47,12 @@ setopt prompt_subst
 PS1='%n@%m $(shrink_path -f)>'
 ```
 
+You can also test it directly in your terminal on the current directory without changing your prompt:
+
+```zsh
+shrink_path -f
+```
+
 The following options are available:
 
 ```
