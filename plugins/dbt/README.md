@@ -19,7 +19,7 @@ plugins=(... dbt)
 | dbtrtm | `dbtrm && dbttm`                                 | Run and test modified models only                    |
 | dbtrs  | `dbt clean; dbt deps; dbt seed`                  | Re-seed data                                         |
 | dbtfrt | `dbtrs; dbt run --full-refresh; dbt test`        | Perform a full fresh run with tests                  |
-| dbtcds | `dbt docs generate; dbt docs serve`              | Generate docs without compiling                      |
+| dbtcds | `dbt docs generate; dbt docs serve`              | Generate docs and serve them (compiling the project)                      |
 | dbtds  | `dbt docs generate --no-compile; dbt docs serve` | Generate and serve docs skipping doc. re-compilation |
 
 ## Maintainer
