@@ -158,6 +158,15 @@ znt_list_themes (array) - list of themes to try out with Ctrl-T, e.g. ( "white/b
 znt_list_instant_select - should pressing enter in search mode leave tool (0 or 1)
 ```
 
+For example, to draw window borders and customize `n-history` from `~/.zshrc`
+without editing `~/.config/znt/*.conf`:
+
+```zsh
+znt_list_border=1
+znt_history_active_text="reverse"
+znt_history_keywords=( "git" "docker" )
+```
+
 If you used `ZNT` before `v2.1.12`, remove old configuration files `~/.config/znt/*.conf` so that `ZNT`
 can update them to the latest versions that support integration with `Zshrc`. If you used installer
 then run it again (after the remove of configuration files).
