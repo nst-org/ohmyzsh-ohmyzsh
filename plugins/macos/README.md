@@ -40,6 +40,16 @@ plugins=(... macos)
 | `btrestart`   | Restart the Bluetooth daemon                             |
 | `freespace`   | Erases purgeable disk space with 0s on the selected disk |
 
+For example, use `ofd` to open your current directory in Finder, or pass a
+directory path to open a different one. Quote paths containing spaces:
+
+```zsh
+ofd
+ofd "$HOME/Documents/My Project"
+```
+
+Replace `My Project` with an existing folder name.
+
 ## Acknowledgements
 
 Original author: [Sorin Ionescu](https://github.com/sorin-ionescu)
