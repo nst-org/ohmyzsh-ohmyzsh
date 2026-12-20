@@ -14,9 +14,9 @@ The plugin works by changing the path that the command hash points to, so
 instead of `ls` pointing to `/bin/ls`, it points to wherever `gls` is
 installed.
 
-Since `hash -rf` or `rehash` refreshes the command hashes, it also wraps
-`hash` and `rehash` so that the coreutils binding is always done again
-after calling these two commands.
+Commands such as `hash -r` and `rehash` can clear the command hashes.
+The plugin uses a `preexec` hook to check whether `whoami` still points to
+`gwhoami` before each interactive command and restores the bindings if needed.
 
 Look at the source code of the plugin to see which GNU coreutils are tried
 to rebind. Open an issue if there are some missing.
