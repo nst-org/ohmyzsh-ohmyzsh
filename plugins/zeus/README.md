@@ -48,3 +48,8 @@ You also need to have the `zeus` gem installed.
 | _zdbmigrate_ | `zeus rake db:migrate db:test:prepare`                             |
 | _zdbc_       | `zeus rake db:create`                                              |
 | _zdbcm_      | `zeus rake db:create db:migrate db:test:prepare`                   |
+
+### Cleaning up crashed Zeus instances
+
+If Zeus crashes and leaves behind a `.zeus.sock` file, use `zsw` or
+`zweep` from your Rails project directory to remove it before restarting Zeus.
