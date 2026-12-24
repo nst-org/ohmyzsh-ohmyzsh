@@ -138,6 +138,19 @@ This plugin can be configured to use the keychain when loading using the followi
 zstyle :omz:plugins:ssh-agent ssh-add-args --apple-load-keychain
 ```
 
+## Check that it works
+
+After opening a new terminal, confirm that an agent is running and see which keys it holds:
+
+```zsh
+echo $SSH_AUTH_SOCK   # should print a socket path
+ssh-add -l            # lists loaded keys
+```
+
+If `ssh-add -l` prints `The agent has no identities.`, the agent is running but no key
+is loaded yet. This is normal when the `lazy` setting is enabled. If it prints
+`Could not open a connection to your authentication agent.`, the agent is not running.
+
 ## Credits
 
 Based on code from Joseph M. Reagle: https://www.cygwin.com/ml/cygwin/2001-06/msg00537.html
